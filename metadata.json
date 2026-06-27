@@ -1,0 +1,6 @@
+{
+  "name": "Lumière d'Or",
+  "description": "A premium French culinary and epicurean fine dining restaurant experience featuring a handcrafted editorial interface with dynamic menus, story timelines, private salons, and an interactive booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

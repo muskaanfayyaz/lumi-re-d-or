@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #C5A059;
+  --color-primary-container: #A8833E;
+  --color-on-primary-container: #0A0A0A;
+  
+  --color-surface: #0A0A0A;
+  --color-surface-dim: #050505;
+  --color-surface-bright: #1E1E1E;
+  --color-surface-container-lowest: #020202;
+  --color-surface-container-low: #0D0D0D;
+  --color-surface-container: #121212;
+  --color-surface-container-high: #171717;
+  --color-surface-container-highest: #222222;
+  
+  --color-on-surface: #F5F5F0;
+  --color-on-surface-variant: #CBB996;
+  --color-outline: #A39373;
+  --color-outline-variant: #3C3629;
+  
+  --color-tertiary: #fa9891;
+  --color-bordeaux: #3a1c1a;
+}
+
+@layer base {
+  body {
+    background-color: #0A0A0A;
+    color: #F5F5F0;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Premium noise texture overlay to create photographic, atmospheric grain */
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyBAMAAADsEZWCAAAAElBMVEUAAAAAAAAAAAAAAAAAAAAAAADgKxmiAAAABXRSTlMAMzMzM968B3UAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAySURBVDjLY2AYBaNgFIyCUTAqGEZBQWFRYWFBEZggKigYLCggKCgYpCAoKAgoDAoKBhMAANfLBFU6363pAAAAAElFTkSuQmCC');
+}
+
+/* Soft glassmorphic card for details */
+.glass-panel {
+  background: rgba(245, 245, 240, 0.03);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(245, 245, 240, 0.08);
+}
+
+.glass-card {
+  background: rgba(245, 245, 240, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(245, 245, 240, 0.1);
+}
+
+/* Classical elegant dotted leader for connecting menu item names to prices */
+.dotted-leader {
+  border-bottom: 1px dotted rgba(197, 160, 89, 0.3);
+  flex-grow: 1;
+  margin: 0 12px;
+  margin-bottom: 6px;
+}
+
+/* Grayscale to color transition */
+.grayscale-to-color {
+  filter: grayscale(100%);
+  transition: filter 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grayscale-to-color:hover {
+  filter: grayscale(0%);
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom fine-dining ambient shadows */
+.ambient-shadow {
+  box-shadow: 0 40px 60px -15px rgba(197, 160, 89, 0.04), 0 0 40px 0 rgba(0, 0, 0, 0.8);
+}
+
+.gold-glow:hover {
+  box-shadow: 0 0 30px rgba(197, 160, 89, 0.15);
+  border-color: rgba(197, 160, 89, 0.3);
+}
